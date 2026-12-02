@@ -31,8 +31,9 @@ permissive_mode = tk.asbool(tk.config.get('ckanext.keycloak.user_membership_perm
 """
 Default capacity: capacity used if not specified in the role suffix
 Accepted: dataset, member, editor, admin
+Empty value disables all rules linked to Keycloak roles.
 """
-ckan_default_capacity = tk.config.get('ckanext.keycloak.user_membership_capacity_default', environ.get('CKANEXT__KEYCLOAK__USER_MEMBERSHIP_CAPACITY_DEFAULT', "dataset"))
+ckan_default_capacity = tk.config.get('ckanext.keycloak.user_membership_capacity_default', environ.get('CKANEXT__KEYCLOAK__USER_MEMBERSHIP_CAPACITY_DEFAULT', ""))
 
 
 """
