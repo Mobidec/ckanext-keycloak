@@ -73,7 +73,7 @@ def _api_package_collaborator_delete(package_id: str, user_id: str) -> List[dict
 
 def update_user_from_keycloak(keycloak_userinfo: dict, keycloak_roles: List[str], ckan_user_id: str) -> None:
     log.info(f"Updating user '{ckan_user_id}' from Keycloak roles")
-    if rules.ckan_default_capacity == "":
+    if rules.ckan_default_capacity == "" or rules.ckan_default_capacity == "disabled":
         # do not propagate any Keycloak role if this was not setup
         log.info("Canceled because no ckan_default_capacity was configured")
         return

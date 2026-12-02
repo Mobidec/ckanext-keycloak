@@ -11,5 +11,5 @@ When publishing a new release, copy the relevant section on the [Github release 
 
 ### Changed
 
-- Mode for propagating Keycloak roles to CKAN group/dataset membership is disabled by default.
+- Mode for propagating Keycloak roles to CKAN group/dataset membership is "disabled" by default.
 
